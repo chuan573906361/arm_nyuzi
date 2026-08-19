@@ -1,4 +1,6 @@
-This is a project with axi connecting between arm and a gpgpu core called nyuzi which is running on the xilinx board(zc706)
+
+
+This is a project with axi connecting between arm and a gpgpu core called nyuzi which is running on the xilinx board(zc706, xc7z045ffg900-2)
 nyuzi core github:https://github.com/jbush001/NyuziProcessor
 
 nyuzi project updates frequently.Now it is optimized for use cases like blockchain mining, deep learning, and autonomous driving .The project is amazing!!!
@@ -15,7 +17,3 @@ software architechture:
 
 block design:
 ![block design](blockDesign.jpg)
-
-
-
-
